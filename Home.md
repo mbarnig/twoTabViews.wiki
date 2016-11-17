@@ -1,4 +1,4 @@
-Welcome to the twoTabViews wiki!
+Welcome to the twoTabViews wiki which is destinated to developers!
 
 Procedure to create a TabView: 
 
